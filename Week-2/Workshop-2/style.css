@@ -1,0 +1,418 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ffffff;
+    color: #24213a;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: white;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #3926bd;
+}
+
+.logo span {
+    color: #ffb84d;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #5145d8;
+}
+
+.login-btn {
+    background: #5145d8;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 7px;
+    font-size: 13px;
+}
+
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    padding: 65px 8%;
+    background: linear-gradient(
+        120deg,
+        #5145ff,
+        #b3a5ff,
+        #fff0e9
+    );
+}
+
+.hero-content {
+    background: rgba(255, 255, 255, 0.92);
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.small-title {
+    color: #5145d8;
+    font-size: 12px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    color: #201c3d;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 18px;
+    color: #5145d8;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: #5145d8;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+    font-size: 14px;
+}
+
+.primary-btn:hover {
+    background: #3023a7;
+}
+
+.hero-image {
+    margin: 0;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.hero-image figcaption {
+    color: #fff;
+    text-align: center;
+    margin-top: 8px;
+}
+
+
+.section-label {
+    color: #5145d8;
+    font-size: 12px;
+    font-weight: bold;
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+.topics h2,
+.courses h2 {
+    text-align: center;
+    font-size: 29px;
+    margin-bottom: 30px;
+}
+
+/* TOPICS SECTION */
+.topics {
+    padding: 65px 8%;
+}
+
+.topic-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.topic-card {
+    background: #f6f5fa;
+    padding: 25px 15px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.topic-card:hover {
+    background: #e8e4ff;
+    transform: translateY(-5px);
+}
+
+.topic-icon {
+    font-size: 28px;
+    color: #5145d8;
+    margin-bottom: 10px;
+}
+
+.topic-card h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.topic-card p {
+    color: #777;
+    font-size: 12px;
+}
+
+.courses {
+    background: #f8f7fc;
+    padding: 65px 8%;
+}
+
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+}
+
+.course-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+.course-info {
+    padding: 18px;
+}
+
+.category {
+    background: #eae7ff;
+    color: #5145d8;
+    font-size: 11px;
+    padding: 5px 10px;
+    border-radius: 20px;
+}
+
+.course-info h3 {
+    font-size: 17px;
+    margin: 15px 0 8px;
+}
+
+.course-info p {
+    color: #777;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.course-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.course-bottom strong {
+    color: #5145d8;
+}
+
+.course-bottom span {
+    color: #ffb52e;
+    letter-spacing: 2px;
+}
+
+/* VIDEO SECTION */
+.video-section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.video-section h2,
+.audio-section h2 {
+    font-size: 28px;
+    color: #30245e;
+    margin-bottom: 10px;
+}
+
+.video-section p,
+.audio-section p {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.video-section video {
+    width: 100%;
+    max-width: 750px;
+    max-height: 400px;
+    border-radius: 12px;
+}
+
+.video-section figcaption {
+    color: #777;
+    font-size: 13px;
+}
+
+.audio-section {
+    padding: 45px 8%;
+    text-align: center;
+    background: #f6f4ff;
+}
+
+.audio-section audio {
+    width: 100%;
+    max-width: 500px;
+}
+
+
+.about-section {
+    padding: 55px 12%;
+    text-align: center;
+    background: #5145d8;
+    color: white;
+}
+
+.about-section h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 15px;
+}
+
+/* FOOTER */
+footer {
+    background: #211b42;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+/* TABLET RESPONSIVE DESIGN */
+@media screen and (max-width: 900px) {
+
+    header {
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        padding: 40px 5%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .topic-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 25px 5%;
+    }
+
+    .hero-content {
+        padding: 25px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-image img {
+        height: 260px;
+    }
+
+    .topic-container {
+        grid-template-columns: 1fr;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    .topics,
+    .courses {
+        padding: 40px 6%;
+    }
+
+    .topics h2,
+    .courses h2 {
+        font-size: 24px;
+    }
+
+    .video-section h2,
+    .audio-section h2 {
+        font-size: 23px;
+    }
+}
