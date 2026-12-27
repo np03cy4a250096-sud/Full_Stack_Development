@@ -1,0 +1,11 @@
+vendor/
+cache/*
+!cache/.gitkeep
+
+config.php
+
+uploads/*
+!uploads/.gitkeep
+online-learning.jpg
+
+
